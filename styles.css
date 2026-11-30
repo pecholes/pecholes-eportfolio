@@ -1146,9 +1146,9 @@ a:focus-visible {
 .home-page .hero {
     background: linear-gradient(
         120deg,
-        #14213D 0%,
-        #1E40AF 45%,
-        #6D28D9 100%
+        #2B5FB8 0%,
+        #3D6AC9 45%,
+        #805BD1 100%
     );
     color: #FFFFFF;
     padding: 80px 40px;
@@ -1160,15 +1160,15 @@ a:focus-visible {
 }
 
 .home-page .hero h2 {
-    color: #C7D2FE;
+    color: #FFFFFF;
 }
 
 .home-page .hero .title {
-    color: #C7D2FE;
+    color: #FFFFFF;
 }
 
 .home-page .hero p {
-    color: #E0E7FF;
+    color: #FFFFFF;
 }
 
 .home-page .hero img {
