@@ -1163,6 +1163,10 @@ a:focus-visible {
     color: #C7D2FE;
 }
 
+.home-page .hero .title {
+    color: #C7D2FE;
+}
+
 .home-page .hero p {
     color: #E0E7FF;
 }
